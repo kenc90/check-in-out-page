@@ -1,4 +1,4 @@
-var cacheName = 'v20';
+var cacheName = 'v21';
 var cacheFiles = [
 	'./fonts/Framework7Icons-Regular.eot',
     './fonts/Framework7Icons-Regular.ttf',
